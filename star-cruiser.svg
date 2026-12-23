@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="fuselage" x1="210" y1="245" x2="1090" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111820"/>
+      <stop offset=".16" stop-color="#52616b"/>
+      <stop offset=".38" stop-color="#b9c5ca"/>
+      <stop offset=".61" stop-color="#e2e9e9"/>
+      <stop offset=".82" stop-color="#7d8d96"/>
+      <stop offset="1" stop-color="#1a232a"/>
+    </linearGradient>
+    <linearGradient id="fuselageSide" x1="280" y1="300" x2="1050" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1b242c"/>
+      <stop offset=".34" stop-color="#52616a"/>
+      <stop offset=".69" stop-color="#2a353d"/>
+      <stop offset="1" stop-color="#070c11"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="340" y1="110" x2="780" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#26323a"/>
+      <stop offset=".19" stop-color="#788992"/>
+      <stop offset=".45" stop-color="#c8d1d4"/>
+      <stop offset=".68" stop-color="#65747c"/>
+      <stop offset="1" stop-color="#161f26"/>
+    </linearGradient>
+    <linearGradient id="wingDark" x1="360" y1="155" x2="770" y2="515" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111920"/>
+      <stop offset=".55" stop-color="#35434b"/>
+      <stop offset="1" stop-color="#0a1015"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="590" y1="242" x2="790" y2="358" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ecffff"/>
+      <stop offset=".16" stop-color="#91fbff"/>
+      <stop offset=".42" stop-color="#1789b0"/>
+      <stop offset=".7" stop-color="#061924"/>
+      <stop offset=".88" stop-color="#23536a"/>
+      <stop offset="1" stop-color="#bffbff"/>
+    </linearGradient>
+    <linearGradient id="engineFlame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8dfaff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#4cecff" stop-opacity=".42"/>
+      <stop offset=".78" stop-color="#f4ffff"/>
+      <stop offset="1" stop-color="#69f4ff"/>
+    </linearGradient>
+    <radialGradient id="engineCore">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".2" stop-color="#d8ffff"/>
+      <stop offset=".52" stop-color="#3eeaff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#008cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-40%" width="150%" height="190%">
+      <feDropShadow dx="-10" dy="24" stdDeviation="16" flood-color="#000" flood-opacity=".8"/>
+    </filter>
+    <filter id="engineGlow" x="-70%" y="-160%" width="300%" height="420%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="lampGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="surfaceNoise" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045 .01" numOctaves="3" seed="19" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values=".14 0 0 0 .2  .15 0 0 0 .21  .16 0 0 0 .22  0 0 0 .34 0"/>
+    </filter>
+    <clipPath id="hullClip">
+      <path d="M214 284c32-48 111-92 204-105l171-10 184 22 353 57c38 6 53 20 50 34-4 20-28 35-72 46l-286 51c-95 17-178 13-261-2L306 355c-75-13-112-38-92-71Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#engineGlow)" opacity=".84">
+    <path d="M32 243c69-5 123 15 178 40-58-4-121 3-193 17Z" fill="url(#engineFlame)"/>
+    <path d="M28 361c68 4 124-13 182-37-55 52-133 81-222 93Z" fill="url(#engineFlame)"/>
+  </g>
+
+  <g filter="url(#softShadow)" stroke-linejoin="round">
+    <g stroke="#11191f" stroke-width="4">
+      <path d="M347 260 606 84 739 104 824 204 596 294Z" fill="url(#wing)"/>
+      <path d="M350 344 593 543 715 507 821 398 603 306Z" fill="url(#wingDark)"/>
+      <path d="M310 279 503 144 612 166 660 235 451 314Z" fill="url(#wingDark)"/>
+      <path d="M310 327 500 496 606 462 657 395 451 321Z" fill="url(#wing)"/>
+    </g>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M607 84 738 104 824 204" stroke="#b9c9cf" stroke-width="11"/>
+      <path d="M593 543 715 507 821 398" stroke="#7c8c94" stroke-width="10"/>
+      <path d="M503 144 612 166 660 235" stroke="#66767f" stroke-width="9"/>
+      <path d="M500 496 606 462 657 395" stroke="#a6b6bd" stroke-width="9"/>
+    </g>
+
+    <g fill="none" stroke="#081016" stroke-width="14">
+      <path d="M655 77 882 138"/>
+      <path d="M616 554 829 442"/>
+      <path d="M521 128 626 178"/>
+      <path d="M425 517 609 449"/>
+    </g>
+    <g fill="none" stroke="#aab9c0" stroke-width="6">
+      <path d="M655 77 882 138"/>
+      <path d="M616 554 829 442"/>
+      <path d="M521 128 626 178"/>
+      <path d="M425 517 609 449"/>
+    </g>
+    <g fill="#fff6d2" stroke="#fff" stroke-width="2">
+      <circle cx="883" cy="138" r="6"/>
+      <circle cx="830" cy="442" r="6"/>
+      <circle cx="626" cy="178" r="5"/>
+      <circle cx="424" cy="517" r="5"/>
+      <circle cx="804" cy="153" r="4"/>
+      <circle cx="760" cy="427" r="4"/>
+    </g>
+    <g fill="#5edfff" filter="url(#lampGlow)">
+      <circle cx="882" cy="138" r="4"/>
+      <circle cx="830" cy="442" r="4"/>
+      <circle cx="626" cy="178" r="3"/>
+      <circle cx="424" cy="517" r="3"/>
+    </g>
+
+    <path d="M214 284c32-48 111-92 204-105l171-10 184 22 353 57c38 6 53 20 50 34-4 20-28 35-72 46l-286 51c-95 17-178 13-261-2L306 355c-75-13-112-38-92-71Z" fill="url(#fuselage)"/>
+    <path d="M241 287c51-38 112-67 183-82l174-20 167 17 322 53-338 28-253 18-231-3Z" fill="#dbe4e5" fill-opacity=".2"/>
+    <path d="M212 315c59 50 138 70 234 82l268 44 196-7 308-49-336 79c-108 24-207 17-298 0l-241-44c-84-16-127-46-131-105Z" fill="url(#fuselageSide)"/>
+    <path d="M458 178 590 168 637 198 591 225 479 220 431 205Z" fill="#323f48" stroke="#c7d1d5" stroke-opacity=".33" stroke-width="2"/>
+    <path d="M558 197 665 204 754 225 697 257 575 247 525 222Z" fill="#171f27" stroke="#98a7ae" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M566 211 668 221 722 237 687 251 585 237 551 230Z" fill="url(#canopy)" stroke="#e4feff" stroke-opacity=".63" stroke-width="3"/>
+    <path d="M595 217c30 1 55 4 77 10-16 6-36 10-61 12-18-6-26-13-16-22Z" fill="#f5ffff" fill-opacity=".56"/>
+
+    <g clip-path="url(#hullClip)" style="mix-blend-mode:soft-light" opacity=".34">
+      <rect x="205" y="160" width="920" height="310" filter="url(#surfaceNoise)"/>
+    </g>
+
+    <g fill="none" stroke="#d6e0e3" stroke-opacity=".42" stroke-width="2">
+      <path d="M402 233 587 220 692 245 574 273 420 261Z"/>
+      <path d="M721 225 894 247 885 279 705 260Z"/>
+      <path d="M905 250 1079 280 1018 313 877 284Z"/>
+      <path d="M357 293 541 282 601 309 432 330Z"/>
+      <path d="M645 292 884 303 829 339 621 331Z"/>
+      <path d="M874 318 1070 291 1107 310 905 352Z"/>
+    </g>
+
+    <g fill="#071016" stroke="#9eacb2" stroke-opacity=".4" stroke-width="2">
+      <path d="M331 248 421 231 464 243 373 263Z"/>
+      <path d="M331 358 422 374 465 359 373 341Z"/>
+      <path d="M760 269 815 273 802 298 746 293Z"/>
+      <path d="M816 225 889 235 873 257 800 247Z"/>
+      <path d="M951 264 1020 276 1004 294 938 282Z"/>
+      <path d="M716 337 808 344 784 362 691 354Z"/>
+    </g>
+
+    <g fill="none" stroke="#0b1218" stroke-width="7">
+      <path d="M293 242 336 232 351 247 310 263"/>
+      <path d="M293 360 339 370 358 354 314 341"/>
+      <path d="M269 267 309 258 318 274 278 286"/>
+      <path d="M269 336 311 345 320 331 280 319"/>
+    </g>
+    <g>
+      <circle cx="278" cy="258" r="22" fill="#080d12"/>
+      <circle cx="278" cy="258" r="15" fill="url(#engineCore)"/>
+      <circle cx="277" cy="343" r="22" fill="#080d12"/>
+      <circle cx="277" cy="343" r="15" fill="url(#engineCore)"/>
+      <circle cx="304" cy="286" r="10" fill="#101920" stroke="#a9b9c0" stroke-opacity=".52" stroke-width="2"/>
+      <circle cx="302" cy="316" r="8" fill="#111a21" stroke="#a9b9c0" stroke-opacity=".45" stroke-width="2"/>
+    </g>
+
+    <g fill="#ffcf6a" filter="url(#lampGlow)">
+      <circle cx="405" cy="239" r="3.4"/>
+      <circle cx="477" cy="250" r="2.5"/>
+      <circle cx="929" cy="319" r="3"/>
+      <circle cx="1004" cy="302" r="2.5"/>
+    </g>
+    <g fill="#59edff" filter="url(#lampGlow)">
+      <circle cx="708" cy="251" r="3.5"/>
+      <circle cx="787" cy="281" r="2.6"/>
+      <circle cx="895" cy="291" r="2.2"/>
+      <circle cx="1077" cy="300" r="2.7"/>
+    </g>
+    <g stroke="#131d24" stroke-width="3" fill="#7e8e96">
+      <path d="M1068 280 1116 290 1111 299 1061 291Z"/>
+      <path d="M1093 290 1171 304 1168 309 1089 298Z"/>
+      <path d="M722 279 775 291 766 300 713 289Z"/>
+    </g>
+  </g>
+</svg>
