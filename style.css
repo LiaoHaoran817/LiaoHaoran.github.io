@@ -6223,3 +6223,59 @@ main > section:not(:first-child) {
 
 .pilot-radar::after { z-index: 2; }
 .pilot-radar .radar-sweep { z-index: 3; }
+
+/* Realistic photo replacements for project fleet and contact moon */
+.fleet-photo {
+  position: absolute;
+  inset: 5% 2%;
+  z-index: 0;
+  width: 96%;
+  height: 90%;
+  object-fit: cover;
+  object-position: 46% 48%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  opacity: 0.9;
+  mask-image: radial-gradient(ellipse at center, #000 58%, transparent 96%);
+  pointer-events: none;
+}
+
+.fleet-visual::before {
+  display: none;
+}
+
+.fleet-visual .mission-status {
+  z-index: 4;
+}
+
+.fleet-visual .turbolaser {
+  z-index: 3;
+  opacity: 0.32;
+}
+
+.death-star {
+  background: #05070d;
+  border-color: rgba(255, 255, 255, 0.18);
+  opacity: 0.96;
+}
+
+.death-star-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 38%;
+  filter: contrast(1.08) saturate(0.95);
+}
+
+.death-star::after {
+  background: radial-gradient(circle at 34% 28%, transparent 0 54%, rgba(0, 0, 0, 0.32) 80%, rgba(0, 0, 0, 0.68) 100%);
+}
+
+@media (max-width: 760px) {
+  .fleet-photo {
+    border-radius: 20px;
+  }
+}
